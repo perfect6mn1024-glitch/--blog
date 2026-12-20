@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  color: #222;
+  background-color: #f4f4f4;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)), url('bg.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 680px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 36px 28px;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  line-height: 1.9;
+}
+
+h1 {
+  font-size: 1.3rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+}
+
+.date {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.content {
+  font-size: 1.05rem;
+  margin-bottom: 40px;
+  white-space: pre-wrap;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  font-size: 0.9rem;
+}
+
+.nav a {
+  color: #333;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  padding: 10px 0;
+  border-bottom: 1px dotted #ccc;
+}
+
+.list a {
+  color: #222;
+  text-decoration: none;
+}
+
+.list a:hover {
+  text-decoration: underline;
+}
