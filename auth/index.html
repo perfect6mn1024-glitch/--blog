@@ -1,1 +1,147 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>伊須第一ビル 認証システム</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background: #e9edf0;
+      font-family: "Yu Gothic", "Meiryo", sans-serif;
+      color: #263442;
+    }
+
+    .panel {
+      width: 100%;
+      max-width: 420px;
+      padding: 38px 30px;
+      background: #fff;
+      border: 1px solid #cbd3da;
+      box-shadow: 0 8px 28px #24344718;
+    }
+
+    .system {
+      text-align: center;
+      color: #637586;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 22px;
+      margin: 0 0 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 13px;
+      color: #7b8791;
+      margin-bottom: 32px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 9px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #bdc7d0;
+      font-size: 20px;
+      letter-spacing: 5px;
+      text-align: center;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #526f89;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 18px;
+      padding: 14px;
+      border: none;
+      background: #344d63;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #263c50;
+    }
+
+    #message {
+      min-height: 22px;
+      margin-top: 18px;
+      text-align: center;
+      font-size: 13px;
+      color: #a33c3c;
+    }
+
+    .footer {
+      margin-top: 30px;
+      padding-top: 14px;
+      border-top: 1px solid #e2e6e9;
+      text-align: center;
+      font-size: 10px;
+      color: #9aa4ac;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <div class="system">ISU FIRST BUILDING</div>
+    <h1>認証システム</h1>
+    <div class="subtitle">開発資料室 アクセス認証</div>
+
+    <form id="authForm">
+      <label for="password">本日の認証コードを入力してください。</label>
+      <input
+        id="password"
+        type="text"
+        inputmode="text"
+        autocomplete="off"
+        maxlength="12"
+        required
+      >
+      <button type="submit">認証</button>
+    </form>
+
+    <div id="message" role="status"></div>
+
+    <div class="footer">AUTHORIZED ACCESS ONLY</div>
+  </main>
+
+  <script>
+    document.getElementById("authForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const password = document.getElementById("password").value.trim();
+
+      if (password === "0739") {
+        window.location.href = "success.html";
+      } else {
+        document.getElementById("message").textContent =
+          "認証に失敗しました。コードを確認してください。";
+      }
+    });
+  </script>
+</body>
+</html>
+
